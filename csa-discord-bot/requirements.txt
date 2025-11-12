@@ -1,0 +1,12 @@
+python-dotenv
+nextcord
+aiohttp
+arxiv
+pdfminer.six
+PyPDF2
+sumy
+numpy
+scikit-learn
+beautifulsoup4
+requests
+rapidfuzz
